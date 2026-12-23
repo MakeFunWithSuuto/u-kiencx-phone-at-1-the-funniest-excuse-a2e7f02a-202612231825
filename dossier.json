@@ -1,0 +1,6 @@
+{
+  "entry": "At 60% you told Mom I was dying so you could hang up. I won't make you a liar.",
+  "length": 78,
+  "voice": "the phone itself, explaining why it is now at 1%",
+  "source": "main.ts writes exactly this line to /output/entry.txt, with no trailing newline"
+}
